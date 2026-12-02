@@ -13,6 +13,7 @@ USER_SOUNDS = {
     488612016571809802: 'vanya.wav',
     500241498693042176: 'kaban.wav',
     630745011486720030: 'krutoi.wav',
+    451603584916914196: 'vadim.wav',
 }
 
 intents = discord.Intents.default()
